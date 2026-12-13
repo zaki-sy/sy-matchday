@@ -12,7 +12,8 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
 <link rel="icon" type="image/png" href="favicon.png?v=2">
 <title>SY Matchday</title>
-<!-- SY Matchday ver3.6（リンクを Countdown の上の「Links」カード（タイル）に・右上は「最新にする」と「設定」だけ・Progress のカードをなくす・Apple Music をやめて YouTube の埋めこみ（3つまで）に・右の列を Countdown → Today's Book → Progress の順に・今日の一冊を英語表記に・短縮日課・授業時間の変更をその日だけ・スマホの下のバーをなくす・次のChelsea戦からFotMobへ・リンクのアイコンを選べる・リンクを右上のアイコンに・試合からFotMobへ・Apple Musicを今日の一冊の下に・時計に秒・日付をマッチデー・プログラム風に・Notta・リンク集・Apple Music・GOALを青に・上の切り替えをなくす・今日の一冊の表紙・今日の一冊・大事さの色分け・何時間目の札・フォントを端末の画面用に（Windows＝Segoe UI＋Yu Gothic UI）・スマホにも更新ボタン・アイコンはChelseaのエンブレム・追加は受信トレイに固定・時刻は日付の横・追加は受信トレイ・いつもすべて表示・BIZ UDPゴシック・Lucideのアイコン・デザイン Stamford Blue・タスクを差しこむタイムライン・チップ式の編集・試合の読みこみを速く・ライオンのロゴの切り取りを直す・プレミアリーグを画面からESPNへ直接読む・English Premier League とライオンのロゴ） -->
+<!-- SY Matchday ver3.7（SY Book Notes のリンクを新しいURL（zaki-sy）に）
+     ver3.6（リンクを Countdown の上の「Links」カード（タイル）に・右上は「最新にする」と「設定」だけ・Progress のカードをなくす・Apple Music をやめて YouTube の埋めこみ（3つまで）に・右の列を Countdown → Today's Book → Progress の順に・今日の一冊を英語表記に・短縮日課・授業時間の変更をその日だけ・スマホの下のバーをなくす・次のChelsea戦からFotMobへ・リンクのアイコンを選べる・リンクを右上のアイコンに・試合からFotMobへ・Apple Musicを今日の一冊の下に・時計に秒・日付をマッチデー・プログラム風に・Notta・リンク集・Apple Music・GOALを青に・上の切り替えをなくす・今日の一冊の表紙・今日の一冊・大事さの色分け・何時間目の札・フォントを端末の画面用に（Windows＝Segoe UI＋Yu Gothic UI）・スマホにも更新ボタン・アイコンはChelseaのエンブレム・追加は受信トレイに固定・時刻は日付の横・追加は受信トレイ・いつもすべて表示・BIZ UDPゴシック・Lucideのアイコン・デザイン Stamford Blue・タスクを差しこむタイムライン・チップ式の編集・試合の読みこみを速く・ライオンのロゴの切り取りを直す・プレミアリーグを画面からESPNへ直接読む・English Premier League とライオンのロゴ） -->
 <style>
 :root{
   --page:#f4f4f5; --card:#fff; --line:#ececee; --soft:#f6f6f7; --hover:#fafafa;
@@ -1179,7 +1180,7 @@ function render(){
   renderProgress(now);
 }
 // 画面の設定（ver2.5）：リンク集・Apple Music。中継に覚えさせて、全部の端末で同じにする
-const DEFAULT_LINKS=[{t:'授業ログ（Notion）',u:'https://www.notion.so/5fa3994a6b984181b7a63140eab8918e'},{t:'TickTick',u:'https://ticktick.com/webapp/'},{t:'SY Book Notes',u:'https://zakkironi06-boop.github.io/sy-book-notes/'},{t:'Googleカレンダー',u:'https://calendar.google.com/calendar/r'},{t:NOTTA_NAME,u:NOTTA_APP}];
+const DEFAULT_LINKS=[{t:'授業ログ（Notion）',u:'https://www.notion.so/5fa3994a6b984181b7a63140eab8918e'},{t:'TickTick',u:'https://ticktick.com/webapp/'},{t:'SY Book Notes',u:'https://zaki-sy.github.io/sy-book-notes/'},{t:'Googleカレンダー',u:'https://calendar.google.com/calendar/r'},{t:NOTTA_NAME,u:NOTTA_APP}];
 let lkEditing=false, lkDraft=null, muEditing=false, muKey=null;
 let LOCAL_PREFS=null;
 function prefs(){ if(DATA&&DATA.prefs) return DATA.prefs; if(DATA&&MODE==='live'){ DATA.prefs={music:'',links:DEFAULT_LINKS.slice()}; return DATA.prefs; } return LOCAL_PREFS||(LOCAL_PREFS={music:'',links:DEFAULT_LINKS.slice()}); }
